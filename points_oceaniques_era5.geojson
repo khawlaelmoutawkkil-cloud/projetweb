@@ -1,0 +1,1447 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.0,
+          35.0
+        ]
+      },
+      "properties": {
+        "point_id": "ocean_Atlantique_Nord",
+        "region": "Zone_Oceanique",
+        "longitude": -10.0,
+        "latitude": 35.0,
+        "type_point": "oceanique",
+        "source_donnees": "ERA5 2023 - ECMWF",
+        "resolution_spatiale": "0.25°",
+        "periode_reference": "Données mensuelles 2023",
+        "unites": "degrés Celsius",
+        "date_extraction": "2025-11-17 20:15:14.809934",
+        "t2m_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": 16.3,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": 15.8,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": 16.8,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": 18.0,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": 18.9,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": 21.2,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": 21.2,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": 22.3,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": 22.2,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": 22.3,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": 20.0,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": 18.1,
+            "valide": true
+          }
+        ],
+        "t2m_mois_valides": 12,
+        "t2m_m01": 16.3,
+        "t2m_m02": 15.8,
+        "t2m_m03": 16.8,
+        "t2m_m04": 18.0,
+        "t2m_m05": 18.9,
+        "t2m_m06": 21.2,
+        "t2m_m07": 21.2,
+        "t2m_m08": 22.3,
+        "t2m_m09": 22.2,
+        "t2m_m10": 22.3,
+        "t2m_m11": 20.0,
+        "t2m_m12": 18.1,
+        "sst_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": 18.4,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": 17.1,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": 17.6,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": 18.8,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": 19.9,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": 21.8,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": 22.1,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": 22.7,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": 23.3,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": 23.4,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": 22.1,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": 20.2,
+            "valide": true
+          }
+        ],
+        "sst_mois_valides": 12,
+        "sst_m01": 18.4,
+        "sst_m02": 17.1,
+        "sst_m03": 17.6,
+        "sst_m04": 18.8,
+        "sst_m05": 19.9,
+        "sst_m06": 21.8,
+        "sst_m07": 22.1,
+        "sst_m08": 22.7,
+        "sst_m09": 23.3,
+        "sst_m10": 23.4,
+        "sst_m11": 22.1,
+        "sst_m12": 20.2,
+        "t2m_annuel": {
+          "moyenne_annuelle": 19.4,
+          "minimum_annuel": 15.8,
+          "maximum_annuel": 22.3
+        },
+        "sst_annuel": {
+          "moyenne_annuelle": 20.6,
+          "minimum_annuel": 17.1,
+          "maximum_annuel": 23.4
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.5,
+          35.8
+        ]
+      },
+      "properties": {
+        "point_id": "ocean_Détroit_Gibraltar",
+        "region": "Zone_Oceanique",
+        "longitude": -5.5,
+        "latitude": 35.8,
+        "type_point": "oceanique",
+        "source_donnees": "ERA5 2023 - ECMWF",
+        "resolution_spatiale": "0.25°",
+        "periode_reference": "Données mensuelles 2023",
+        "unites": "degrés Celsius",
+        "date_extraction": "2025-11-17 20:15:14.810296",
+        "t2m_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": 13.2,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": 13.5,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": 15.5,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": 17.9,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": 19.1,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": 22.4,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": 25.2,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": 25.1,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": 22.3,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": 20.5,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": 16.9,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": 14.4,
+            "valide": true
+          }
+        ],
+        "t2m_mois_valides": 12,
+        "t2m_m01": 13.2,
+        "t2m_m02": 13.5,
+        "t2m_m03": 15.5,
+        "t2m_m04": 17.9,
+        "t2m_m05": 19.1,
+        "t2m_m06": 22.4,
+        "t2m_m07": 25.2,
+        "t2m_m08": 25.1,
+        "t2m_m09": 22.3,
+        "t2m_m10": 20.5,
+        "t2m_m11": 16.9,
+        "t2m_m12": 14.4,
+        "sst_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": NaN,
+            "valide": true
+          }
+        ],
+        "sst_mois_valides": 12,
+        "sst_m01": NaN,
+        "sst_m02": NaN,
+        "sst_m03": NaN,
+        "sst_m04": NaN,
+        "sst_m05": NaN,
+        "sst_m06": NaN,
+        "sst_m07": NaN,
+        "sst_m08": NaN,
+        "sst_m09": NaN,
+        "sst_m10": NaN,
+        "sst_m11": NaN,
+        "sst_m12": NaN,
+        "t2m_annuel": {
+          "moyenne_annuelle": 18.8,
+          "minimum_annuel": 13.2,
+          "maximum_annuel": 25.2
+        },
+        "sst_annuel": {
+          "moyenne_annuelle": NaN,
+          "minimum_annuel": NaN,
+          "maximum_annuel": NaN
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0,
+          33.5
+        ]
+      },
+      "properties": {
+        "point_id": "ocean_Cote_Casablanca",
+        "region": "Zone_Oceanique",
+        "longitude": -8.0,
+        "latitude": 33.5,
+        "type_point": "oceanique",
+        "source_donnees": "ERA5 2023 - ECMWF",
+        "resolution_spatiale": "0.25°",
+        "periode_reference": "Données mensuelles 2023",
+        "unites": "degrés Celsius",
+        "date_extraction": "2025-11-17 20:15:14.810424",
+        "t2m_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": 14.5,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": 14.6,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": 16.3,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": 18.0,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": 19.0,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": 22.4,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": 22.8,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": 23.6,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": 21.9,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": 21.4,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": 17.9,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": 15.8,
+            "valide": true
+          }
+        ],
+        "t2m_mois_valides": 12,
+        "t2m_m01": 14.5,
+        "t2m_m02": 14.6,
+        "t2m_m03": 16.3,
+        "t2m_m04": 18.0,
+        "t2m_m05": 19.0,
+        "t2m_m06": 22.4,
+        "t2m_m07": 22.8,
+        "t2m_m08": 23.6,
+        "t2m_m09": 21.9,
+        "t2m_m10": 21.4,
+        "t2m_m11": 17.9,
+        "t2m_m12": 15.8,
+        "sst_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": 18.0,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": 16.4,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": 17.0,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": 17.7,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": 19.5,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": 22.5,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": 22.6,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": 22.3,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": 22.4,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": 21.9,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": 19.6,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": 18.3,
+            "valide": true
+          }
+        ],
+        "sst_mois_valides": 12,
+        "sst_m01": 18.0,
+        "sst_m02": 16.4,
+        "sst_m03": 17.0,
+        "sst_m04": 17.7,
+        "sst_m05": 19.5,
+        "sst_m06": 22.5,
+        "sst_m07": 22.6,
+        "sst_m08": 22.3,
+        "sst_m09": 22.4,
+        "sst_m10": 21.9,
+        "sst_m11": 19.6,
+        "sst_m12": 18.3,
+        "t2m_annuel": {
+          "moyenne_annuelle": 19.0,
+          "minimum_annuel": 14.5,
+          "maximum_annuel": 23.6
+        },
+        "sst_annuel": {
+          "moyenne_annuelle": 19.9,
+          "minimum_annuel": 16.4,
+          "maximum_annuel": 22.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.8,
+          30.2
+        ]
+      },
+      "properties": {
+        "point_id": "ocean_Cote_Agadir",
+        "region": "Zone_Oceanique",
+        "longitude": -9.8,
+        "latitude": 30.2,
+        "type_point": "oceanique",
+        "source_donnees": "ERA5 2023 - ECMWF",
+        "resolution_spatiale": "0.25°",
+        "periode_reference": "Données mensuelles 2023",
+        "unites": "degrés Celsius",
+        "date_extraction": "2025-11-17 20:15:14.810540",
+        "t2m_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": 16.5,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": 15.9,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": 18.0,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": 18.3,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": 18.5,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": 20.8,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": 20.3,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": 22.1,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": 21.0,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": 22.2,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": 19.2,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": 17.6,
+            "valide": true
+          }
+        ],
+        "t2m_mois_valides": 12,
+        "t2m_m01": 16.5,
+        "t2m_m02": 15.9,
+        "t2m_m03": 18.0,
+        "t2m_m04": 18.3,
+        "t2m_m05": 18.5,
+        "t2m_m06": 20.8,
+        "t2m_m07": 20.3,
+        "t2m_m08": 22.1,
+        "t2m_m09": 21.0,
+        "t2m_m10": 22.2,
+        "t2m_m11": 19.2,
+        "t2m_m12": 17.6,
+        "sst_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": 17.5,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": 15.7,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": 17.6,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": 18.2,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": 18.2,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": 20.5,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": 19.8,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": 20.8,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": 21.2,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": 21.0,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": 18.7,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": 18.3,
+            "valide": true
+          }
+        ],
+        "sst_mois_valides": 12,
+        "sst_m01": 17.5,
+        "sst_m02": 15.7,
+        "sst_m03": 17.6,
+        "sst_m04": 18.2,
+        "sst_m05": 18.2,
+        "sst_m06": 20.5,
+        "sst_m07": 19.8,
+        "sst_m08": 20.8,
+        "sst_m09": 21.2,
+        "sst_m10": 21.0,
+        "sst_m11": 18.7,
+        "sst_m12": 18.3,
+        "t2m_annuel": {
+          "moyenne_annuelle": 19.2,
+          "minimum_annuel": 15.9,
+          "maximum_annuel": 22.2
+        },
+        "sst_annuel": {
+          "moyenne_annuelle": 19.0,
+          "minimum_annuel": 15.7,
+          "maximum_annuel": 21.2
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.2,
+          27.1
+        ]
+      },
+      "properties": {
+        "point_id": "ocean_Cote_Laayoune",
+        "region": "Zone_Oceanique",
+        "longitude": -13.2,
+        "latitude": 27.1,
+        "type_point": "oceanique",
+        "source_donnees": "ERA5 2023 - ECMWF",
+        "resolution_spatiale": "0.25°",
+        "periode_reference": "Données mensuelles 2023",
+        "unites": "degrés Celsius",
+        "date_extraction": "2025-11-17 20:15:14.810689",
+        "t2m_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": 17.0,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": 16.5,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": 20.9,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": 20.6,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": 21.0,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": 23.6,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": 24.6,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": 26.1,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": 24.1,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": 26.5,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": 21.4,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": 18.5,
+            "valide": true
+          }
+        ],
+        "t2m_mois_valides": 12,
+        "t2m_m01": 17.0,
+        "t2m_m02": 16.5,
+        "t2m_m03": 20.9,
+        "t2m_m04": 20.6,
+        "t2m_m05": 21.0,
+        "t2m_m06": 23.6,
+        "t2m_m07": 24.6,
+        "t2m_m08": 26.1,
+        "t2m_m09": 24.1,
+        "t2m_m10": 26.5,
+        "t2m_m11": 21.4,
+        "t2m_m12": 18.5,
+        "sst_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": NaN,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": NaN,
+            "valide": true
+          }
+        ],
+        "sst_mois_valides": 12,
+        "sst_m01": NaN,
+        "sst_m02": NaN,
+        "sst_m03": NaN,
+        "sst_m04": NaN,
+        "sst_m05": NaN,
+        "sst_m06": NaN,
+        "sst_m07": NaN,
+        "sst_m08": NaN,
+        "sst_m09": NaN,
+        "sst_m10": NaN,
+        "sst_m11": NaN,
+        "sst_m12": NaN,
+        "t2m_annuel": {
+          "moyenne_annuelle": 21.7,
+          "minimum_annuel": 16.5,
+          "maximum_annuel": 26.5
+        },
+        "sst_annuel": {
+          "moyenne_annuelle": NaN,
+          "minimum_annuel": NaN,
+          "maximum_annuel": NaN
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.0,
+          23.7
+        ]
+      },
+      "properties": {
+        "point_id": "ocean_Cote_Dakhla",
+        "region": "Zone_Oceanique",
+        "longitude": -16.0,
+        "latitude": 23.7,
+        "type_point": "oceanique",
+        "source_donnees": "ERA5 2023 - ECMWF",
+        "resolution_spatiale": "0.25°",
+        "periode_reference": "Données mensuelles 2023",
+        "unites": "degrés Celsius",
+        "date_extraction": "2025-11-17 20:15:14.810806",
+        "t2m_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": 18.0,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": 16.8,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": 19.2,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": 19.6,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": 19.7,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": 21.8,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": 21.7,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": 22.8,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": 22.0,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": 23.6,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": 21.3,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": 19.5,
+            "valide": true
+          }
+        ],
+        "t2m_mois_valides": 12,
+        "t2m_m01": 18.0,
+        "t2m_m02": 16.8,
+        "t2m_m03": 19.2,
+        "t2m_m04": 19.6,
+        "t2m_m05": 19.7,
+        "t2m_m06": 21.8,
+        "t2m_m07": 21.7,
+        "t2m_m08": 22.8,
+        "t2m_m09": 22.0,
+        "t2m_m10": 23.6,
+        "t2m_m11": 21.3,
+        "t2m_m12": 19.5,
+        "sst_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": 18.1,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": 17.0,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": 18.3,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": 19.6,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": 19.7,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": 21.6,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": 21.1,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": 21.7,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": 21.4,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": 22.2,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": 20.5,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": 19.0,
+            "valide": true
+          }
+        ],
+        "sst_mois_valides": 12,
+        "sst_m01": 18.1,
+        "sst_m02": 17.0,
+        "sst_m03": 18.3,
+        "sst_m04": 19.6,
+        "sst_m05": 19.7,
+        "sst_m06": 21.6,
+        "sst_m07": 21.1,
+        "sst_m08": 21.7,
+        "sst_m09": 21.4,
+        "sst_m10": 22.2,
+        "sst_m11": 20.5,
+        "sst_m12": 19.0,
+        "t2m_annuel": {
+          "moyenne_annuelle": 20.5,
+          "minimum_annuel": 16.8,
+          "maximum_annuel": 23.6
+        },
+        "sst_annuel": {
+          "moyenne_annuelle": 20.0,
+          "minimum_annuel": 17.0,
+          "maximum_annuel": 22.2
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0,
+          35.5
+        ]
+      },
+      "properties": {
+        "point_id": "ocean_Mediterranee",
+        "region": "Zone_Oceanique",
+        "longitude": -3.0,
+        "latitude": 35.5,
+        "type_point": "oceanique",
+        "source_donnees": "ERA5 2023 - ECMWF",
+        "resolution_spatiale": "0.25°",
+        "periode_reference": "Données mensuelles 2023",
+        "unites": "degrés Celsius",
+        "date_extraction": "2025-11-17 20:15:14.810915",
+        "t2m_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": 14.6,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": 14.3,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": 16.2,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": 18.2,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": 19.5,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": 22.4,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": 25.7,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": 25.7,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": 23.3,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": 21.5,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": 18.1,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": 15.8,
+            "valide": true
+          }
+        ],
+        "t2m_mois_valides": 12,
+        "t2m_m01": 14.6,
+        "t2m_m02": 14.3,
+        "t2m_m03": 16.2,
+        "t2m_m04": 18.2,
+        "t2m_m05": 19.5,
+        "t2m_m06": 22.4,
+        "t2m_m07": 25.7,
+        "t2m_m08": 25.7,
+        "t2m_m09": 23.3,
+        "t2m_m10": 21.5,
+        "t2m_m11": 18.1,
+        "t2m_m12": 15.8,
+        "sst_mensuel": [
+          {
+            "mois": 1,
+            "nom_mois": "Janvier",
+            "valeur": 16.7,
+            "valide": true
+          },
+          {
+            "mois": 2,
+            "nom_mois": "Février",
+            "valeur": 15.4,
+            "valide": true
+          },
+          {
+            "mois": 3,
+            "nom_mois": "Mars",
+            "valeur": 16.1,
+            "valide": true
+          },
+          {
+            "mois": 4,
+            "nom_mois": "Avril",
+            "valeur": 17.5,
+            "valide": true
+          },
+          {
+            "mois": 5,
+            "nom_mois": "Mai",
+            "valeur": 19.3,
+            "valide": true
+          },
+          {
+            "mois": 6,
+            "nom_mois": "Juin",
+            "valeur": 21.5,
+            "valide": true
+          },
+          {
+            "mois": 7,
+            "nom_mois": "Juillet",
+            "valeur": 24.5,
+            "valide": true
+          },
+          {
+            "mois": 8,
+            "nom_mois": "Août",
+            "valeur": 24.5,
+            "valide": true
+          },
+          {
+            "mois": 9,
+            "nom_mois": "Septembre",
+            "valeur": 23.3,
+            "valide": true
+          },
+          {
+            "mois": 10,
+            "nom_mois": "Octobre",
+            "valeur": 21.3,
+            "valide": true
+          },
+          {
+            "mois": 11,
+            "nom_mois": "Novembre",
+            "valeur": 18.4,
+            "valide": true
+          },
+          {
+            "mois": 12,
+            "nom_mois": "Décembre",
+            "valeur": 17.2,
+            "valide": true
+          }
+        ],
+        "sst_mois_valides": 12,
+        "sst_m01": 16.7,
+        "sst_m02": 15.4,
+        "sst_m03": 16.1,
+        "sst_m04": 17.5,
+        "sst_m05": 19.3,
+        "sst_m06": 21.5,
+        "sst_m07": 24.5,
+        "sst_m08": 24.5,
+        "sst_m09": 23.3,
+        "sst_m10": 21.3,
+        "sst_m11": 18.4,
+        "sst_m12": 17.2,
+        "t2m_annuel": {
+          "moyenne_annuelle": 19.6,
+          "minimum_annuel": 14.3,
+          "maximum_annuel": 25.7
+        },
+        "sst_annuel": {
+          "moyenne_annuelle": 19.6,
+          "minimum_annuel": 15.4,
+          "maximum_annuel": 24.5
+        }
+      }
+    }
+  ]
+}

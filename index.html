@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ERA5 Maroc - Visualisation Climatique</title>
+    
+    <!-- MapLibre GL -->
+    <link href="https://unpkg.com/maplibre-gl@3.3.1/dist/maplibre-gl.css" rel="stylesheet" />
+    <script src="https://unpkg.com/maplibre-gl@3.3.1/dist/maplibre-gl.js"></script>
+    
+    <!-- Deck.GL et Turf -->
+    <script src="https://unpkg.com/deck.gl@8.9.24/dist.min.js"></script>
+    <script src="https://unpkg.com/@turf/turf/turf.min.js"></script>
+    
+    <!-- Styles CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="map"></div>
+    <div id="tooltip"></div>
+
+    <!-- Panel de contrôle amélioré -->
+    <div id="control-panel">
+        <div class="panel-header">
+            <i class="fas fa-temperature-high"></i>
+            <h1>ERA5 Maroc 2023 - Analyse Climatique</h1>
+        </div>
+
+        <div class="control-group">
+            <label for="variable-select">
+                <i class="fas fa-sliders-h"></i> Variable Climatique :
+            </label>
+            <select id="variable-select">
+                <option value="t2m">🌡️ Température Air à 2m (T2M)</option>
+                <option value="sst">🌊 Température Surface Mer (SST)</option>
+            </select>
+        </div>
+
+        <div class="control-group">
+            <label for="month-select">
+                <i class="fas fa-calendar-alt"></i> Période Mensuelle :
+            </label>
+            <select id="month-select">
+                <option value="1">❄️ Janvier - Hiver</option>
+                <option value="2">🌨️ Février - Hiver</option>
+                <option value="3">🌷 Mars - Printemps</option>
+                <option value="4">🌼 Avril - Printemps</option>
+                <option value="5">🌺 Mai - Printemps</option>
+                <option value="6">☀️ Juin - Été</option>
+                <option value="7">🔥 Juillet - Été</option>
+                <option value="8">🌞 Août - Été</option>
+                <option value="9">🍂 Septembre - Automne</option>
+                <option value="10">🍁 Octobre - Automne</option>
+                <option value="11">🌧️ Novembre - Automne</option>
+                <option value="12">🎄 Décembre - Hiver</option>
+            </select>
+        </div>
+
+        <!-- Barre de couleur avec échelle thermique réaliste -->
+        <div id="color-bar">
+            <div class="color-bar-title" id="color-bar-title">Échelle Thermique - Température Air (°C)</div>
+            <div class="color-gradient">
+                <span>❄️ 0°C</span>
+                <div class="gradient" id="temperature-gradient" style="background: linear-gradient(90deg, 
+                    #0066cc 0%,    /* Bleu froid */
+                    #00ccff 20%,   /* Bleu frais */
+                    #00ff99 40%,   /* Vert doux */
+                    #ffff00 60%,   /* Jaune agréable */
+                    #ff9900 80%,   /* Orange chaud */
+                    #ff3300 100%   /* Rouge très chaud */
+                );"></div>
+                <span>🔥 40°C</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; margin-top: 5px; font-size: 9px; color: #7f8c8d;">
+                <span>Froid</span>
+                <span>Fraîs</span>
+                <span>Dou</span>
+                <span>Chaud</span>
+                <span>Très chaud</span>
+            </div>
+        </div>
+
+        <div class="info-panel">
+            <div class="info-item">
+                <i class="fas fa-database"></i>
+                <span>Source: ERA5 2023 - ECMWF Copernicus</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-ruler-combined"></i>
+                <span>Résolution Spatiale: 0.25° (~28km)</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-clock"></i>
+                <span>Fréquence: Données Mensuelles Moyennes</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Points: 72 Terrestres + 7 Océaniques</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Légende améliorée -->
+    <div id="legend">
+        <div class="legend-header">
+            <i class="fas fa-map-legend"></i>
+            <span>Légende Interactive</span>
+        </div>
+        <div class="legend-content">
+            <div class="legend-item">
+                <div class="legend-color" id="legend-gradient" style="background: linear-gradient(90deg, 
+                    #0066cc, #00ccff, #00ff99, #ffff00, #ff9900, #ff3300);"></div>
+            </div>
+            <div class="legend-item">
+                <div class="legend-symbol region"></div>
+                <span>Régions Administratives</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-symbol point"></div>
+                <span>Stations Terrestres</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-symbol ocean"></div>
+                <span>Points Océaniques</span>
+            </div>
+            <div class="legend-item" style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e8f4fc;">
+                <small style="color: #7f8c8d; font-size: 11px;">
+                    <i class="fas fa-mouse-pointer"></i> Cliquez sur les points pour les détails
+                </small>
+            </div>
+        </div>
+    </div>
+
+    <!-- Font Awesome pour les icônes -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    
+    <!-- Script principal -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,457 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+#map {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Panel de contrôle */
+#control-panel {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(255, 255, 255, 0.98);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    z-index: 1000;
+    min-width: 320px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+#control-panel:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+}
+
+.panel-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid;
+    border-image: linear-gradient(90deg, #0066cc, #00ccff) 1;
+}
+
+.panel-header i {
+    color: #0066cc;
+    font-size: 24px;
+    margin-right: 12px;
+    background: linear-gradient(135deg, #0066cc, #00ccff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.panel-header h1 {
+    font-size: 20px;
+    color: #2c3e50;
+    font-weight: 700;
+    background: linear-gradient(135deg, #2c3e50, #3498db);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.control-group {
+    margin-bottom: 20px;
+}
+
+.control-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #34495e;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.control-group label i {
+    margin-right: 8px;
+    width: 16px;
+    color: #3498db;
+}
+
+.control-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e8f4fc;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #f8fbfe, #e8f4fc);
+    font-size: 14px;
+    transition: all 0.3s ease;
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+.control-group select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+    background: white;
+}
+
+/* Barre de couleur améliorée */
+#color-bar {
+    margin-top: 20px;
+    padding: 15px;
+    background: linear-gradient(135deg, #f8fbfe, #e8f4fc);
+    border-radius: 10px;
+    border: 2px solid #e8f4fc;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.color-bar-title {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #2c3e50;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.color-gradient {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #7f8c8d;
+    font-weight: 600;
+}
+
+.gradient {
+    flex-grow: 1;
+    height: 25px;
+    margin: 0 10px;
+    border-radius: 8px;
+    border: 2px solid white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* Panel d'information */
+.info-panel {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px solid #e8f4fc;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 12px;
+    color: #7f8c8d;
+    padding: 5px 0;
+}
+
+.info-item i {
+    margin-right: 10px;
+    width: 14px;
+    color: #3498db;
+    background: linear-gradient(135deg, #3498db, #2ecc71);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Légende améliorée */
+#legend {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.98);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    z-index: 1000;
+    min-width: 250px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+#legend:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+}
+
+.legend-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-weight: 700;
+    color: #2c3e50;
+    font-size: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e8f4fc;
+}
+
+.legend-header i {
+    margin-right: 10px;
+    color: #e74c3c;
+    background: linear-gradient(135deg, #e74c3c, #e67e22);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 13px;
+    color: #34495e;
+    padding: 5px 0;
+}
+
+.legend-color {
+    width: 100%;
+    height: 20px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    border: 2px solid white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.legend-symbol {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    margin-right: 12px;
+    border: 2px solid white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.legend-symbol.region {
+    background: linear-gradient(135deg, #3498db, #2ecc71);
+}
+
+.legend-symbol.point {
+    background: linear-gradient(135deg, #e74c3c, #e67e22);
+}
+
+.legend-symbol.ocean {
+    background: linear-gradient(135deg, #0066cc, #00ccff);
+}
+
+/* Tooltip amélioré */
+#tooltip {
+    position: absolute;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(248, 251, 254, 0.98));
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+    pointer-events: none;
+    z-index: 1001;
+    max-width: 380px;
+    border-left: 5px solid;
+    border-image: linear-gradient(135deg, #3498db, #2ecc71) 1;
+    display: none;
+    font-size: 14px;
+    line-height: 1.6;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.tooltip-content {
+    color: #2c3e50;
+}
+
+.tooltip-content b {
+    color: #2c3e50;
+    font-size: 16px;
+    display: block;
+    margin-bottom: 8px;
+    background: linear-gradient(135deg, #2c3e50, #3498db);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+
+.tooltip-content small {
+    color: #7f8c8d;
+    font-size: 12px;
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.tooltip-content .coordinates {
+    font-size: 11px;
+    color: #95a5a6;
+    margin-top: 8px;
+    font-family: 'Courier New', monospace;
+    background: #f8f9fa;
+    padding: 5px 8px;
+    border-radius: 5px;
+    border-left: 3px solid #3498db;
+}
+
+/* Indicateurs de température dans le tooltip */
+.temp-indicator {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 6px;
+    border: 2px solid white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.temp-cold { background: linear-gradient(135deg, #0066cc, #00ccff); }
+.temp-cool { background: linear-gradient(135deg, #00ccff, #00ff99); }
+.temp-mild { background: linear-gradient(135deg, #00ff99, #ffff00); }
+.temp-warm { background: linear-gradient(135deg, #ffff00, #ff9900); }
+.temp-hot { background: linear-gradient(135deg, #ff9900, #ff3300); }
+.temp-very-hot { background: linear-gradient(135deg, #ff3300, #cc0000); }
+
+/* Badges pour les statistiques */
+.stat-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: 700;
+    margin: 2px;
+    color: white;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.stat-avg { background: linear-gradient(135deg, #3498db, #2980b9); }
+.stat-min { background: linear-gradient(135deg, #2ecc71, #27ae60); }
+.stat-max { background: linear-gradient(135deg, #e74c3c, #c0392b); }
+
+/* Responsive */
+@media (max-width: 768px) {
+    #control-panel {
+        top: 10px;
+        left: 10px;
+        right: 10px;
+        min-width: auto;
+    }
+    
+    #legend {
+        bottom: 10px;
+        right: 10px;
+        left: 10px;
+    }
+    
+    .color-gradient {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .gradient {
+        margin: 8px 0;
+        order: -1;
+    }
+    
+    .panel-header h1 {
+        font-size: 18px;
+    }
+}
+
+/* Animations améliorées */
+#tooltip {
+    animation: slideInUp 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.control-group select {
+    animation: slideInLeft 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Effet de pulse pour les points au survol */
+.pulse-effect {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Style pour le tableau des valeurs mensuelles */
+.monthly-table {
+    max-height: 200px;
+    overflow-y: auto;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #e8f4fc;
+}
+
+.monthly-table table {
+    width: 100%;
+    font-size: 11px;
+    border-collapse: collapse;
+    background: white;
+}
+
+.monthly-table th {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    padding: 8px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.monthly-table td {
+    padding: 6px 8px;
+    border-bottom: 1px solid #f8f9fa;
+}
+
+.monthly-table tr:hover {
+    background: #f8f9fa;
+}
+
+.current-month {
+    background: linear-gradient(135deg, #fff3cd, #ffeaa7) !important;
+    font-weight: 700;
+}
+
+/* Indicateur de qualité des données */
+.data-quality {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.quality-good { background: #2ecc71; }
+.quality-fair { background: #f39c12; }
+.quality-poor { background: #e74c3c; }
